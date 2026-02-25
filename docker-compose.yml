@@ -1,0 +1,9 @@
+services:
+  recon:
+    build: .
+    image: sentinel-recon
+    volumes:
+      - ./Results:/app/Results     # persist scan JSON results
+      - ./reports:/app/reports     # persist HTML/txt reports
+    # Pass any args after 'docker-compose run --rm recon'
+    # e.g: docker-compose run --rm recon example.com --all

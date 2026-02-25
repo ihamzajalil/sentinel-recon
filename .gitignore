@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# Tool outputs — don't commit scan results
+Results/
+reports/
+
+# Secrets / logs
+*.log
+*.env
+
+# VS Code
+.vscode/
+
+# Docker
+*.tar.gz
